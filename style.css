@@ -1,0 +1,172 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-size: 12px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+  appearance: none;
+  outline: none;
+}
+
+.main-container {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  grid-template-areas:
+    "header header"
+    "toolbar canvas"
+    "toolbar tool-options"
+    "toolbar footer";
+
+  grid-template-rows: 60px 1fr 80px 50px;
+
+  min-height: 100dvh;
+}
+
+.header {
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  font-size: 2rem;
+  color: white;
+  grid-area: header;
+  background: linear-gradient(
+    90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(237, 221, 83, 1) 100%
+  );
+}
+
+.tool-bar {
+  padding-top: 50px;
+  grid-area: toolbar;
+  background-color: #111;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  align-items: stretch;
+  justify-content: flex-start;
+}
+
+.toolbar-btn {
+  cursor: pointer;
+  background-color: transparent;
+  color: #ccc;
+  font-size: 2.5rem;
+  border: none;
+  height: 70px;
+  &.active {
+    background-color: #333;
+  }
+}
+
+#eyedrop-toolbar-btn {
+  position: relative;
+}
+
+#color-picker {
+  position: absolute;
+  right: -75px;
+  top: 0px;
+  #colorPicker {
+    height: 70px;
+    width: 70px;
+  }
+}
+
+.canvas-container {
+  grid-area: canvas;
+  padding: 20px 20px 0px 20px;
+  min-width: 0;
+  min-height: 0;
+}
+
+#canvas {
+  background-color: #fafafa;
+  border-radius: 16px;
+  display: block;
+}
+
+.footer {
+  grid-area: footer;
+  padding-left: 25px;
+  display: flex;
+  align-items: center;
+  font-size: 1.3rem;
+  border-top: 1px #f2f2f2 solid;
+  background-color: #f9f9f9;
+}
+
+#tools-options {
+  grid-area: tool-options;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+}
+
+.tool-options {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  border: 1px #fafafa solid;
+
+  background-color: #fafafa;
+  border-radius: 16px;
+  width: 100%;
+  padding: 10px;
+}
+
+#brush-options {
+  font-size: 1.5rem;
+}
+
+#tool-brush-size {
+  display: flex;
+  flex-direction: row;
+  gap: 5px;
+  align-items: center;
+  input {
+    font-size: 1em;
+    text-align: center;
+  }
+}
+#tool-brush-colors {
+  display: flex;
+  flex: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.color-preset-selector {
+  width: 24px;
+  height: 24px;
+  border: 0px;
+  border-radius: 50%;
+  cursor: pointer;
+  &.active {
+    box-shadow: 0 0 0 1px #fafafa, 0 0 0 3px black;
+  }
+  &.red {
+    background-color: red;
+  }
+  &.black {
+    background-color: black;
+  }
+  &.green {
+    background-color: green;
+  }
+  &.yellow {
+    background-color: yellow;
+  }
+}
+
+.hidden {
+  display: none;
+}
