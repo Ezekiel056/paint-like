@@ -165,6 +165,9 @@ button {
   &.yellow {
     background-color: yellow;
   }
+  &.pink {
+    background-color: pink;
+  }
 }
 
 .hidden {
