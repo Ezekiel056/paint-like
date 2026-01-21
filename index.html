@@ -19,6 +19,10 @@
           <i class="fa-solid fa-pencil"></i>
         </button>
 
+        <button class="toolbar-btn" id="bucket-toolbar-btn" title="Remplir">
+          <i class="fa-solid fa-fill-drip"></i>
+        </button>
+
         <button
           class="toolbar-btn"
           id="eyedrop-toolbar-btn"
@@ -52,11 +56,28 @@
           </div>
           <span>|</span>
           <div id="tool-brush-colors">
-            <button class="color-preset-selector black"></button>
-            <button class="color-preset-selector red active"></button>
+            <button class="color-preset-selector black active"></button>
+            <button class="color-preset-selector red"></button>
             <button class="color-preset-selector green"></button>
             <button class="color-preset-selector yellow"></button>
             <button class="color-preset-selector pink"></button>
+            <button class="color-preset-selector blue"></button>
+            <button class="color-preset-selector orange"></button>
+            <button class="color-preset-selector brown"></button>
+            <button class="color-preset-selector gray"></button>
+            <button class="color-preset-selector cyan"></button>
+          </div>
+        </div>
+        <div class="tool-options hidden" id="eraser-options">
+          <div id="tool-eraser-size">
+            <i class="fa-solid fa-eraser"></i>
+            <input
+              type="number"
+              min="1"
+              max="75"
+              value="12"
+              id="input-eraser-size"
+            />
           </div>
         </div>
       </div>
